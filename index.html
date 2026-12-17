@@ -3,18 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>2027 關西海之京都・城崎・大阪奢華五日行</title>
+  <title>2027 關西海之京都・城崎・大阪五日行</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy-1: #0B192C;
-      --navy-2: #13294B;
-      --navy-3: #1E3A5F;
       --gold: #D4AF37;
-      --gold-light: #E5C158;
+      --gold-light: #F3D97E;
     }
     body {
       font-family: 'Noto Sans TC', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -24,11 +21,11 @@
     }
     .font-serif-tc { font-family: 'Noto Serif TC', serif; }
     .hero-gradient {
-      background: linear-gradient(135deg, #0B192C 0%, #13294B 52%, #1E3A5F 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #1d4ed8 100%);
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .tab-panel { display: none; animation: fadeIn 0.25s ease-out; }
+    .tab-panel { display: none; animation: fadeIn 0.22s ease-out; }
     .tab-panel.active { display: block; }
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
@@ -48,14 +45,14 @@
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(20px);
-      background: rgba(11, 25, 44, 0.96);
+      background: rgba(15, 23, 42, 0.96);
       color: #ffffff;
       border: 1px solid #D4AF37;
       padding: 10px 22px;
       border-radius: 9999px;
       font-size: 13px;
       font-weight: 600;
-      box-shadow: 0 12px 30px rgba(11, 25, 44, 0.35);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.35);
       opacity: 0;
       pointer-events: none;
       transition: all 0.25s ease;
@@ -78,54 +75,61 @@
     <div class="max-w-5xl mx-auto px-4 pt-4 pb-3">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
         <div>
-          <p class="text-[11px] sm:text-xs font-semibold tracking-wider text-[#E5C158] flex items-center gap-1.5">
-            <span>✦</span> 2027.02.06（六）– 02.10（三）・5 天 4 夜
+          <p class="text-[11px] sm:text-xs font-semibold tracking-wider text-[#F3D97E] flex items-center gap-1.5">
+            <span>✦</span> 2027/02/06（六）– 02/10（三）・5 天 4 夜
           </p>
           <h1 class="font-serif-tc text-xl sm:text-2xl font-bold tracking-wide mt-0.5">
-            2027 關西海之京都・城崎・大阪奢華五日行
+            2027 關西海之京都・城崎・大阪五日行
           </h1>
           <div class="flex flex-wrap gap-1.5 text-[11px] mt-2">
-            <span class="px-2.5 py-0.5 rounded-full bg-white/10 border border-[#D4AF37]/40 text-slate-100">
-              🚌 13 人團體包車
+            <span class="px-2.5 py-0.5 rounded-full bg-white/15 border border-white/25 text-white">
+              👥 13 位同行（7 大 6 小）
             </span>
-            <span class="px-2.5 py-0.5 rounded-full bg-white/10 border border-[#D4AF37]/40 text-slate-100">
-              🏨 5 人精華住宿憑證
+            <span class="px-2.5 py-0.5 rounded-full bg-white/15 border border-white/25 text-white">
+              🚌 前 3 日考斯特包車
             </span>
-            <span class="px-2.5 py-0.5 rounded-full bg-white/10 border border-[#D4AF37]/40 text-slate-100">
-              ✈️ 長榮直飛・<strong class="text-[#E5C158]">BR132/BR131</strong>
+            <span class="px-2.5 py-0.5 rounded-full bg-white/15 border border-[#D4AF37]/60 text-[#F3D97E]">
+              🏨 炭平・西村屋本館・華爾道夫
             </span>
           </div>
         </div>
 
-        <!-- Countdown -->
-        <div class="shrink-0 bg-black/25 border border-[#D4AF37]/50 rounded-xl px-3.5 py-2 text-center">
-          <div class="text-[10px] tracking-wider text-[#E5C158] font-semibold">距離 2027/02/06 08:20 出發</div>
-          <div id="countdown-display" class="font-mono text-sm sm:text-base font-bold text-white mt-0.5 tracking-wide">
-            計算中...
+        <div class="flex items-center gap-2.5 shrink-0">
+          <div class="bg-black/25 border border-[#D4AF37]/50 rounded-xl px-3.5 py-2 text-center">
+            <div class="text-[10px] tracking-wider text-[#F3D97E] font-semibold">距離 2027/02/06 08:20 出發</div>
+            <div id="countdown-display" class="font-mono text-sm sm:text-base font-bold text-white mt-0.5 tracking-wide">
+              計算中...
+            </div>
           </div>
+          <button onclick="window.print()" class="no-print px-3.5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-xs font-semibold text-white transition flex items-center gap-1.5" title="列印手冊">
+            <span>🖨</span><span class="hidden sm:inline">列印</span>
+          </button>
         </div>
       </div>
     </div>
 
-    <!-- Sticky Pill Tabs -->
-    <div class="border-t border-white/10 bg-black/20 backdrop-blur-md">
+    <!-- Sticky Pill Tabs (7 Pills) -->
+    <div class="border-t border-white/15 bg-black/20 backdrop-blur-md">
       <nav id="pill-nav" class="max-w-5xl mx-auto px-3 py-2 flex gap-2 overflow-x-auto no-scrollbar" aria-label="行程分頁">
-        <button data-tab="d1" onclick="switchTab('d1')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-[#D4AF37] text-[#0B192C] shadow">
-          D1｜2/6（六）海之京都
+        <button data-tab="overview" onclick="switchTab('overview')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-[#D4AF37] text-[#0f172a] shadow">
+          總覽
         </button>
-        <button data-tab="d2" onclick="switchTab('d2')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/10 text-slate-100 hover:bg-white/20">
-          D2｜2/7（日）城崎外湯
+        <button data-tab="d1" onclick="switchTab('d1')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/15 text-white hover:bg-white/25">
+          D1｜2/6
         </button>
-        <button data-tab="d3" onclick="switchTab('d3')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/10 text-slate-100 hover:bg-white/20">
-          D3｜2/8（一）美山→大阪 &amp; 月波晚餐
+        <button data-tab="d2" onclick="switchTab('d2')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/15 text-white hover:bg-white/25">
+          D2｜2/7
         </button>
-        <button data-tab="d4" onclick="switchTab('d4')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/10 text-slate-100 hover:bg-white/20">
-          D4｜2/9（二）梅田慢活 &amp; 特色晚餐
+        <button data-tab="d3" onclick="switchTab('d3')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/15 text-white hover:bg-white/25">
+          D3｜2/8
         </button>
-        <button data-tab="d5" onclick="switchTab('d5')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/10 text-slate-100 hover:bg-white/20">
-          D5｜2/10（三）返程台北
+        <button data-tab="d4" onclick="switchTab('d4')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/15 text-white hover:bg-white/25">
+          D4｜2/9
         </button>
-        <button data-tab="vouchers" onclick="switchTab('vouchers')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/10 text-slate-100 hover:bg-white/20">
+        <button data-tab="d5" onclick="switchTab('d5')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/15 text-white hover:bg-white/25">
+          D5｜2/10
+        </button>
+        <button data-tab="vouchers" onclick="switchTab('vouchers')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/15 text-white hover:bg-white/25">
           憑證・包車・預算
         </button>
       </nav>
@@ -134,171 +138,237 @@
 
   <main class="max-w-5xl mx-auto px-4 pt-5 space-y-4">
 
-    <!-- ==================== D1｜2/6（六）海之京都 ==================== -->
-    <section id="panel-d1" class="tab-panel active space-y-4">
+    <!-- ==================== 總覽 ==================== -->
+    <section id="panel-overview" class="tab-panel active space-y-5">
+      <!-- Key Stats Grid -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+          <div class="text-xs font-semibold text-slate-500">旅程天數</div>
+          <div class="text-xl font-bold text-[#0f172a] mt-1">5 天 4 夜</div>
+          <div class="text-[11px] text-slate-500 mt-0.5">2027/02/06 – 02/10</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+          <div class="text-xs font-semibold text-slate-500">同行人數</div>
+          <div class="text-xl font-bold text-[#0f172a] mt-1">13 位</div>
+          <div class="text-[11px] text-slate-500 mt-0.5">7 大 6 小（前 3 日包車）</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+          <div class="text-xs font-semibold text-slate-500">行李配置</div>
+          <div class="text-xl font-bold text-[#0f172a] mt-1">15 件</div>
+          <div class="text-[11px] text-slate-500 mt-0.5">28–30 吋大行李</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-[#D4AF37]/60">
+          <div class="text-xs font-semibold text-slate-500">精選住宿</div>
+          <div class="text-xl font-bold text-[#1e3a8a] mt-1">3 家溫泉/酒店</div>
+          <div class="text-[11px] text-slate-500 mt-0.5">炭平・西村屋・華爾道夫</div>
+        </div>
+      </div>
+
+      <!-- Daily Quick Cards -->
+      <div class="space-y-2.5">
+        <h2 class="font-serif-tc text-lg font-bold text-slate-900">📅 每日行程快覽（點擊跳轉）</h2>
+        <div class="grid md:grid-cols-2 gap-3">
+          <button onclick="switchTab('d1')" class="text-left bg-white hover:border-[#1e3a8a] rounded-2xl p-4 shadow-sm border border-slate-200 transition group">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">D1｜2/6（六）</span>
+              <span class="text-xs text-slate-400 group-hover:text-[#1e3a8a] font-semibold">查看詳情 →</span>
+            </div>
+            <p class="text-sm font-semibold text-slate-900 mt-2">抵達關西 → 天橋立 → 伊根舟屋 → 立岩 → 間人溫泉 炭平</p>
+            <p class="text-xs text-slate-500 mt-1">含 19:45 活蟹晚餐・考斯特包車首日</p>
+          </button>
+
+          <button onclick="switchTab('d2')" class="text-left bg-white hover:border-[#1e3a8a] rounded-2xl p-4 shadow-sm border border-slate-200 transition group">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">D2｜2/7（日）</span>
+              <span class="text-xs text-slate-400 group-hover:text-[#1e3a8a] font-semibold">查看詳情 →</span>
+            </div>
+            <p class="text-sm font-semibold text-slate-900 mt-2">竹野濱 → 香住漁港 かどや → 玄武洞 → 城崎溫泉街 → 西村屋本館</p>
+            <p class="text-xs text-slate-500 mt-1">包車 08:30–16:30（8 小時充裕餘裕）</p>
+          </button>
+
+          <button onclick="switchTab('d3')" class="text-left bg-white hover:border-[#1e3a8a] rounded-2xl p-4 shadow-sm border border-slate-200 transition group">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">D3｜2/8（一）</span>
+              <span class="text-xs text-slate-400 group-hover:text-[#1e3a8a] font-semibold">查看詳情 →</span>
+            </div>
+            <p class="text-sm font-semibold text-slate-900 mt-2">城崎大師山纜車 → 出石皿蕎麥麵 玄 → 和久傳之森 → 美山茅葺之里 → 大阪華爾道夫</p>
+            <p class="text-xs text-slate-500 mt-1">含 19:00 北新地 月波晚餐（9 位）</p>
+          </button>
+
+          <button onclick="switchTab('d4')" class="text-left bg-white hover:border-[#1e3a8a] rounded-2xl p-4 shadow-sm border border-slate-200 transition group">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">D4｜2/9（二）</span>
+              <span class="text-xs text-slate-400 group-hover:text-[#1e3a8a] font-semibold">查看詳情 →</span>
+            </div>
+            <p class="text-sm font-semibold text-slate-900 mt-2">梅田 Grand Green Osaka 慢活購物 → FHR USD $600 午茶/SPA → 18:30 大阪特色晚餐</p>
+            <p class="text-xs text-slate-500 mt-1">本日無包車・梅田自由漫遊</p>
+          </button>
+
+          <button onclick="switchTab('d5')" class="text-left bg-white hover:border-[#1e3a8a] rounded-2xl p-4 shadow-sm border border-slate-200 transition group md:col-span-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">D5｜2/10（三）</span>
+              <span class="text-xs text-slate-400 group-hover:text-[#1e3a8a] font-semibold">查看詳情 →</span>
+            </div>
+            <p class="text-sm font-semibold text-slate-900 mt-2">飯店早餐＆退房 → 關西機場 KIX T1 → BR131 返程台北</p>
+            <p class="text-xs text-slate-500 mt-1">本日無包車・提醒預訂 13 人送機專車或搭乘 Haruka</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Winter Important Reminders -->
+      <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5 space-y-2.5">
+        <h2 class="font-serif-tc text-base font-bold text-amber-950 flex items-center gap-2">
+          ⚠️ 冬季與團體重要提醒
+        </h2>
+        <ul class="space-y-2 text-xs sm:text-sm text-amber-950 leading-relaxed list-disc pl-5">
+          <li><strong>冬季日落與末班車：</strong>2 月初關西日落約 <strong>17:30</strong>，天橋立纜車、伊根灣觀光船末班與城崎大師山纜車首末班／天候運休狀況，請於出發前再次確認。</li>
+          <li><strong>2/8 下車飯店更新：</strong>青鳥包車合約下車點仍寫舊地址「曽根崎新地 2-4-1」，請務必於出發前 2 週（<strong>2027/01/23 前</strong>）通知客服更新為 <strong>Waldorf Astoria Osaka（大阪市北区大深町 5-54）</strong>。</li>
+          <li><strong>2/10 返程送機尚未預訂：</strong>青鳥包車僅含 2/6–2/8，返程 13 人＋15 件大行李往關西機場交通請提早另行安排。</li>
+          <li><strong>2/8 晚餐月波人數確認：</strong>目前食べログ訂位為 <strong>9 位</strong>，同行共 13 位，請事先確認其餘 4 位晚餐安排並補齊過敏問卷（Q1）。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== D1｜2/6（六） ==================== -->
+    <section id="panel-d1" class="tab-panel space-y-4">
       <div class="hero-gradient text-white rounded-2xl p-5 shadow-md border-b-4 border-[#D4AF37]">
-        <div class="text-xs font-bold text-[#E5C158] tracking-wider">D1 · 2027/02/06（六）</div>
+        <div class="text-xs font-bold text-[#F3D97E] tracking-wider">D1 · 2027/02/06（六）</div>
         <h2 class="font-serif-tc text-xl font-bold mt-1">關西機場 → 天橋立 → 伊根舟屋 → 立岩 → 間人溫泉 炭平</h2>
-        <p class="text-xs sm:text-sm text-slate-200 mt-2.5 bg-white/10 rounded-xl px-3.5 py-2 leading-relaxed">
-          🚌 <strong>青鳥日本包車・綠牌考斯特小巴</strong>（7大6小共13人＋15件28-30吋行李）｜合約金額 <strong>NT$ 27,900</strong>｜上限 10 小時／300 km｜接機免費等候落地後 90 分鐘（車內僅限飲水禁飲食）。
+        <p class="text-xs sm:text-sm text-slate-100 mt-2.5 bg-white/10 rounded-xl px-3.5 py-2 leading-relaxed">
+          🚌 <strong>青鳥日本包車（綠牌考斯特小巴）</strong>｜7 大 6 小共 13 人＋15 件大行李｜合約 <strong>NT$27,900</strong>｜上限 10 小時 / 300 km｜落地後免費等候 90 分鐘｜車內僅飲水禁飲食。
         </p>
       </div>
 
       <div class="relative timeline-line pl-8 space-y-4">
-        <!-- BR132 -->
+        <!-- 1. BR132 -->
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0B192C] border-2 border-[#D4AF37]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0f172a] border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">✈️ 08:20 - 11:55</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 航程 2 小時 35 分</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">✈️ 08:20 – 11:55</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">航程約 2 小時 35 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">長榮航空 BR132（TPE T2 → KIX T1）</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">實際抵達日本時間 <strong>11:55</strong>，訂位代號 <strong>DY27JJ</strong>，免費託運行李 <strong>2PC</strong>。</p>
-            <div class="flex flex-wrap gap-2 mt-3">
-              <button onclick="copyText('DY27JJ', '訂位代號 DY27JJ')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製代號 DY27JJ</button>
-            </div>
+            <h3 class="text-base font-bold text-slate-900">台北 TPE T2 → 關西機場 KIX T1（長榮航空 BR132）</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">預計當地時間 11:55 抵達關西國際機場第一航廈。</p>
           </div>
         </div>
 
-        <!-- KIX 入境 -->
+        <!-- 2. 通關匯合 -->
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0B192C] border-2 border-[#D4AF37]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0f172a] border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">🛬 11:55 - 13:00</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">🛬 11:55 – 13:00</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 65 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">KIX 入境通關、提領 15 件大型行李與包車匯合</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">接機免費等候至 <strong>13:25</strong>（落地後 90 分鐘），務必保持網路暢通加入司機群組。</p>
+            <h3 class="text-base font-bold text-slate-900">抵達通關、領取 15 件行李、考斯特小巴匯合</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">免費等候至 <strong>13:25</strong>（落地後 90 分），若預計久候須最晚 2 週前通知客服調整上車時間。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
             </div>
           </div>
         </div>
 
-        <!-- 包車移動 -->
-        <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0B192C] border-2 border-[#D4AF37]"></span>
-          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">🚌 13:00 - 15:15</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 約 2 小時 15 分</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900">包車移動｜關西機場 → 天橋立</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">提醒 2 月冬日早黑，15:15 抵達天橋立偏緊，可視當天交通微調（車內僅限飲水禁飲食）。</p>
-            <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/dir/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82%E6%B3%89%E5%B7%9E%E7%A9%BA%E6%B8%AF%E5%8C%971%E7%95%AA%E5%9C%B0,+%E9%97%9C%E8%A5%BF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4/Taiza+Onsen+Sumihei,+3718+%E4%B8%B9%E5%BE%8C%E7%94%BA%E9%96%93%E4%BA%BA,+%E4%BA%AC%E4%B8%B9%E5%BE%8C%E5%B8%82+%E4%BA%AC%E9%83%BD%E5%BA%9C,+Japan/data=!4m14!4m13!1m5!1m1!19sChIJ9_rNIxO5AGARiI-QjZ-ncfE!2m2!1d135.23660189999998!2d34.431999399999995!1m5!1m1!19sChIJf4ud2Bym_18RHSt5w3bjm7E!2m2!1d135.08798299999998!2d35.728964!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">🗺 KIX→間人溫泉炭平全景參考路線</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 天橋立 -->
+        <!-- 3. 天橋立 -->
         <div class="relative">
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
+            <div class="text-[11px] font-semibold text-[#1e3a8a] mb-1.5">↓ 行車約 2 小時 15 分</div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🏔 15:15 - 16:10</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🏔 15:15 – 16:10</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 55 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">天橋立 View Land 飛龍觀</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">日本三景之一；建議 <strong>16:10 前搭乘纜車下山</strong>，避免錯過夕陽與末班時段。</p>
+            <h3 class="text-base font-bold text-slate-900">天橋立 Viewland（飛龍觀）</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">2 月初約 17:30 日落，建議 <strong>16:10 前下山</strong>，保留前往伊根的夕陽時段。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Amanohashidate+Viewland" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
-              <button onclick="copyText('京都府宮津市文珠437', '天橋立 View Land 地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製日文地址</button>
+              <a href="https://www.google.com/maps/search/?api=1&query=Amanohashidate+Viewland" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('京都府宮津市文珠437', '天橋立 Viewland 地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
-        <!-- 伊根 -->
+        <!-- 4. 伊根舟屋 -->
         <div class="relative">
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900">⚠️ 16:40 - 17:20</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900">⚠️ 16:40 – 17:20</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 40 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">伊根舟屋群＆遊覽船</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">⚠️ 冬季提醒：2 月初日落約 17:30，請事先確認當日遊覽船冬季末班船次，若不及搭船可改於「道の駅舟屋の里伊根」展望台遠眺夕照。</p>
+            <h3 class="text-base font-bold text-slate-900">伊根舟屋群＆伊根灣觀光船</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">2 月冬季日落早，觀光船末班時間較早，若延誤可改岸邊快閃拍照或於展望台欣賞夕照。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Ine+Bay+Sightseeing+Boat" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
-              <button onclick="copyText('京都府与謝郡伊根町日出11', '伊根灣遊覽船地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製日文地址</button>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ine+Bay+Sightseeing+Boat" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('京都府与謝郡伊根町日出11', '伊根灣觀光船地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
-        <!-- 立岩 -->
+        <!-- 5. 立岩 -->
         <div class="relative">
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🪨 17:55 - 18:10</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🪨 17:55 – 18:10</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 15 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">立岩（玄武岩柱・丹後七姫傳說地標）</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">冬季傍晚光線偏暗，以快速下車拍照為主。</p>
+            <h3 class="text-base font-bold text-slate-900">立岩（玄武岩柱）</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">黃昏時段視光線與海風彈性調整停留。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Tateiwa+Kyotango+Kyoto" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Tateiwa+Kyotango+Kyoto" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('京都府京丹後市丹後町竹野', '立岩地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
-        <!-- 入住炭平 -->
+        <!-- 6. 入住炭平 -->
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0B192C]"></span>
-          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">🏨 18:35 入住</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700">預約號 27584</span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0f172a]"></span>
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">🏨 18:30 – 19:00 入住</span>
+              <button onclick="copyText('27584', '炭平預約號碼')" class="px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-800 font-mono">預約號碼 27584 📋</button>
             </div>
             <h3 class="text-base font-bold text-slate-900">間人温泉 炭平</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">海天一色 和洋室10帖 × 2房 5位｜總額 <strong>¥579,250</strong>（含稅與入湯稅｜現地決済）。<br/>⚠️ 原訂 15:00 Check-in，預計 18:35–19:10 抵達，<strong>建議事前通知旅館晚到！</strong></p>
-            <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Taiza+Onsen+Sumihei+Kyoto" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
-              <button onclick="copyText('〒627-0201 京都府京丹後市丹後町間人3718', '炭平地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製日文地址</button>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              海天一色和洋室 10 帖｜<strong>19:45 本館晚餐【伝統活がに料理：松】</strong>。<br/>
+              預計超過原訂 15:00 入住，務必提前告知旅館並確認 19:45 用餐時間。
+            </p>
+            <p class="text-xs text-slate-500">
+              地址：〒627-0201 京都府京丹後市丹後町間人3718｜電話：+81 772-75-0005
+            </p>
+            <p class="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
+              註：從關西機場直達炭平約 218 km（約 2 小時 52 分），繞行天橋立＋伊根＋立岩後請留意 10 小時上限與 20:00 後夜間加成。
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="https://www.google.com/maps/search/?api=1&query=Taiza+Onsen+Sumihei+Kyoto" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('〒627-0201 京都府京丹後市丹後町間人3718', '炭平地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
               <a href="tel:+81772750005" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📞 +81 772-75-0005</a>
             </div>
           </div>
         </div>
-
-        <!-- 炭平晚餐 -->
-        <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
-          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 19:45 - 21:30</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 1.75 小時 (105分)</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900">炭平本館晚餐【伝統活がに料理：松】</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">＜特撰＞京都間人の伝統活がに料理（※非間人蟹；夕食開始時間 19:45 予定，先着順）。</p>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- ==================== D2｜2/7（日）城崎外湯 ==================== -->
+    <!-- ==================== D2｜2/7（日） ==================== -->
     <section id="panel-d2" class="tab-panel space-y-4">
       <div class="hero-gradient text-white rounded-2xl p-5 shadow-md border-b-4 border-[#D4AF37]">
-        <div class="text-xs font-bold text-[#E5C158] tracking-wider">D2 · 2027/02/07（日）</div>
+        <div class="text-xs font-bold text-[#F3D97E] tracking-wider">D2 · 2027/02/07（日）</div>
         <h2 class="font-serif-tc text-xl font-bold mt-1">間人溫泉 → 竹野濱 → 香住漁港 → 玄武洞 → 城崎溫泉 西村屋本館</h2>
-        <p class="text-xs sm:text-sm text-slate-200 mt-2.5 bg-white/10 rounded-xl px-3.5 py-2">
-          🚌 <strong>青鳥日本包車・綠牌考斯特小巴</strong>｜合約用車 <strong>08:30–16:30</strong>（NT$ 25,800｜上限 10 小時／300 km）。
+        <p class="text-xs sm:text-sm text-slate-100 mt-2.5 bg-white/10 rounded-xl px-3.5 py-2">
+          🚌 <strong>青鳥日本包車（綠牌考斯特小巴）</strong>｜<strong>08:30 – 16:30</strong>（共 8 小時，充裕餘裕）｜合約 <strong>NT$25,800</strong>。
         </p>
       </div>
 
       <div class="relative timeline-line pl-8 space-y-4">
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0B192C] border-2 border-[#D4AF37]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">🚌 08:30 出發</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">直達約 39.3 km / 56 分</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍳 07:30 – 08:30</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">自間人温泉 炭平早餐後退房出發</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">炭平退房時間 10:00 前，08:30 準時裝載 15 件行李啟程。</p>
-            <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/dir/Taiza+Onsen+Sumihei,+3718+%E4%B8%B9%E5%BE%8C%E7%94%BA%E9%96%93%E4%BA%BA,+%E4%BA%AC%E4%B8%B9%E5%BE%8C%E5%B8%82+%E4%BA%AC%E9%83%BD%E5%BA%9C,+Japan/%E6%97%A5%E6%9C%AC,+%E5%85%B5%E5%BA%AB%E7%9C%8C%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA%E6%B9%AF%E5%B3%B6469,+%E5%9F%8E%E5%B4%8E%E6%BA%AB%E6%B3%89+%E8%A5%BF%E6%9D%91%E5%B1%8B%E6%9C%AC%E9%A4%A8/data=!4m14!4m13!1m5!1m1!19sChIJf4ud2Bym_18RHSt5w3bjm7E!2m2!1d135.08798299999998!2d35.728964!1m5!1m1!19sChIJXSuMMzfI_18RNkmy3ZthqYs!2m2!1d134.8056167!2d35.62535!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">🗺 炭平→西村屋本館直達參考路線</a>
-            </div>
+            <h3 class="text-base font-bold text-slate-900">間人温泉 炭平 早餐＆退房</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">10:00 前退房，預計 08:30 出發。</p>
           </div>
         </div>
 
@@ -306,28 +376,30 @@
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🌊 09:30 - 10:05</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🌊 09:05 – 09:40</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 35 分</span>
             </div>
             <h3 class="text-base font-bold text-slate-900">竹野濱海岸</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">山陰海岸地質公園・日本百選海灘，冬日日本海景觀壯麗，注意海風保暖。</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">冬季海風較強，適合拍照散步。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Takenohama+Beach+Toyooka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Takenohama+Beach+Toyooka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('兵庫県豊岡市竹野町竹野', '竹野濱海岸地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 10:45 - 12:30</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 10:15 – 12:00</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 105 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">香住漁港「漁師之店 かどや」午餐＋海產直賣所</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">13 人團體建議事先確認座位與週日營業狀況。</p>
+            <h3 class="text-base font-bold text-slate-900">香住漁港「漁師のお店 かどや」午餐＆海產直賣</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">13 人建議事前預約確認營業與冬季公休日。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=%E6%BC%81%E5%B8%AB%E3%81%AE%E3%81%8A%E5%BA%97+%E3%81%8B%E3%81%A9%E3%82%84+%E9%A6%99%E4%BD%8F" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=%E6%BC%81%E5%B8%AB%E3%81%AE%E3%81%8A%E5%BA%97+%E3%81%8B%E3%81%A9%E3%82%84+%E9%A6%99%E4%BD%8F" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('兵庫県美方郡香美町香住区香住1452', 'かどや地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
@@ -336,13 +408,14 @@
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🏞 13:10 - 14:00</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🏞 12:45 – 13:35</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 50 分</span>
             </div>
             <h3 class="text-base font-bold text-slate-900">玄武洞公園</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">國家天然紀念物，壯觀柱狀節理玄武岩洞與玄武洞博物館。</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">欣賞柱狀節理地質奇景。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Genbudo+Park+Toyooka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Genbudo+Park+Toyooka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('兵庫県豊岡市赤石1347', '玄武洞公園地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
@@ -351,67 +424,64 @@
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">♨️ 14:20 - 16:30</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 130–140 分</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">♨️ 14:00 – 16:20</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 140 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">城崎溫泉街漫步＆外湯巡禮</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">包車預計 <strong>16:30</strong> 送抵西村屋本館後收工，避免超時費 ¥10,000/hr。</p>
+            <h3 class="text-base font-bold text-slate-900">城崎溫泉街散策＆外湯巡禮</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">柳樹河畔漫步、品嚐溫泉蛋與在地小點。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Kinosaki+Onsen" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Kinosaki+Onsen" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('兵庫県豊岡市城崎町湯島', '城崎溫泉街地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0B192C]"></span>
-          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">🏨 15:00 後可入住（實際 16:30 抵達）</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700">預約號 43888</span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0f172a]"></span>
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">🏨 16:30 入住</span>
+              <button onclick="copyText('43888', '西村屋預約號碼')" class="px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-800 font-mono">預約號碼 43888 📋</button>
             </div>
-            <h3 class="text-base font-bold text-slate-900">城崎溫泉「西村屋本館」</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">new!半露天風呂付き特別室【松の間】禁煙｜5 位總額 <strong>¥529,850</strong>（含入湯稅 ¥750；現場另付湯島財産區入浴料 ¥280/人＝<strong>¥1,400</strong>｜現地決済）。可於「憑證・包車・預算」檢視豐岡市故鄉納稅 STAYNAVI 返禮券說明。</p>
-            <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Nishimuraya+Honkan+Kinosaki" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
-              <button onclick="copyText('〒669-6101 兵庫県豊岡市城崎町湯島469', '西村屋本館地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製日文地址</button>
-              <a href="tel:0796324895" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📞 0796-32-4895</a>
+            <h3 class="text-base font-bold text-slate-900">城崎溫泉 西村屋本館</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              半露天風呂付き特別室【松】《禁煙》｜特選會席『但馬の賛』松葉蟹＆但馬牛熟成肉。<br/>
+              故鄉納稅 STAYNAVI 30% 電子返禮券須保持「現地決済」於櫃檯出示；另收「入浴料」¥280/名；2023/4/1 起全館禁煙。
+            </p>
+            <p class="text-xs text-slate-500">
+              地址：〒669-6101 兵庫県豊岡市城崎町湯島469｜電話：+81 796-32-2211｜註：炭平直達西村屋約 39.3 km（約 56 分）。
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="https://www.google.com/maps/search/?api=1&query=Nishimuraya+Honkan+Kinosaki" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('〒669-6101 兵庫県豊岡市城崎町湯島469', '西村屋本館地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
+              <a href="tel:+81796322211" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📞 +81 796-32-2211</a>
             </div>
-          </div>
-        </div>
-
-        <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
-          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 晚間</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900">西村屋本館特選會席『但馬の賛』〜松葉がにと但馬牛熟成肉〜</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">主室 10 畳享用頂級蟹與但馬牛熟成肉雙饗宴，館內禁煙。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== D3｜2/8（一）美山→大阪 & 月波晚餐 ==================== -->
+    <!-- ==================== D3｜2/8（一） ==================== -->
     <section id="panel-d3" class="tab-panel space-y-4">
-      <div class="hero-gradient text-white rounded-2xl p-5 shadow-md border-b-4 border-[#D4AF37]">
-        <div class="text-xs font-bold text-[#E5C158] tracking-wider">D3 · 2027/02/08（一）</div>
-        <h2 class="font-serif-tc text-xl font-bold mt-1">城崎大師山纜車 → 出石 → 和久傳之森 → 美山茅葺之里 → 大阪華爾道夫酒店 &amp; 月波晚餐</h2>
-        <p class="text-xs sm:text-sm text-slate-200 mt-2.5 bg-white/10 rounded-xl px-3.5 py-2 leading-relaxed">
-          🚌 <strong>青鳥日本包車・最後一日</strong>（合約 08:30–18:30，建議協調微調至 <strong>09:00–19:00</strong> 配合 07:45 早餐與纜車｜NT$ 25,800）。<br/>
-          ⚠️ <strong>重要提醒：</strong>合約終點仍寫待確認「大阪市區精品酒店 曾根崎新地2-4-1」，出發前兩週（<strong>2027/01/23 前</strong>）務必通知更新為「大阪華爾道夫酒店 大深町5-54」。
+      <div class="hero-gradient text-white rounded-2xl p-5 shadow-md border-b-4 border-[#D4AF37] space-y-2.5">
+        <div class="text-xs font-bold text-[#F3D97E] tracking-wider">D3 · 2027/02/08（一）</div>
+        <h2 class="font-serif-tc text-xl font-bold">城崎大師山纜車 → 出石 → 和久傳之森 → 美山茅葺之里 → 大阪華爾道夫 → 北新地 月波</h2>
+        <p class="text-xs sm:text-sm text-slate-100 bg-white/10 rounded-xl px-3.5 py-2">
+          🚌 <strong>青鳥日本包車（綠牌考斯特小巴）</strong>｜建議微調 <strong>09:00 – 19:00</strong>（合約原載 08:30 – 18:30）｜合約 <strong>NT$25,800</strong>｜超時每小時 ¥10,000 直接付司機。
         </p>
+        <div class="bg-red-700 text-white rounded-xl px-3.5 py-2 text-xs font-semibold leading-relaxed">
+          ⚠️ 重要提醒：合約下車點仍寫舊地址「大阪市區精品酒店（曽根崎新地2-4-1）」，請務必於出發兩週前通知客服改為「Waldorf Astoria Osaka（大阪市北区大深町5-54）」。
+        </div>
       </div>
 
       <div class="relative timeline-line pl-8 space-y-4">
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍳 07:45 - 08:45</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍳 07:45 – 08:45</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">西村屋本館・和食早餐</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">預約確認書標明 07:45～；退房時間 11:00 前，預計 08:50 退房。</p>
+            <h3 class="text-base font-bold text-slate-900">西村屋本館 和食早餐（07:45〜）＆退房（11:00 前）</h3>
           </div>
         </div>
 
@@ -419,28 +489,30 @@
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🚡 09:00 - 10:10</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🚡 09:00 – 10:10</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 70 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">城崎大師山纜車</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">溫泉寺與山頂展望台俯瞰城崎溫泉街與日本海；注意確認冬季纜車首班約 09:10 起營運。</p>
+            <h3 class="text-base font-bold text-slate-900">城崎溫泉大師山纜車</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">配合早餐與首班纜車時間（約 09:10），出發前確認當日天候是否運休。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Kinosaki+Onsen+Ropeway" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Kinosaki+Onsen+Ropeway" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('兵庫県豊岡市城崎町湯島806-1', '城崎纜車地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 10:45 - 12:15</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 10:50 – 12:20</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 90 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">出石城下町＆出石皿蕎麥麵「玄」午餐</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">參觀日本最古鐘樓辰鼓樓，品味但馬小京都名物手打皿蕎麥麵。</p>
+            <h3 class="text-base font-bold text-slate-900">出石城下町（辰鼓樓）＆出石皿蕎麥麵「玄」午餐</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">13 人團體提前確認訂位與公休日。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Izushi+Shinkoro+Toyooka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Izushi+Shinkoro+Toyooka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('兵庫県豊岡市出石町八木68', '出石城下町地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
@@ -449,13 +521,14 @@
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🌲 13:05 - 14:20</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🌲 13:15 – 14:30</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 75 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">和久傳之森＆森の中の家 安野光雅館</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">安藤忠雄設計美術館與京都丹後老舖料亭森林園區，品嚐蕨餅／抹茶小歇（出發前確認週一是否休館）。</p>
+            <h3 class="text-base font-bold text-slate-900">和久傳之森＆安野光雅美術館</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">出發前確認美術館冬季營業時間與公休。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Wakuden+no+Mori+Kyotango" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Wakuden+no+Mori+Kyotango" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('京都府京丹後市久美浜町谷764', '和久傳之森地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
@@ -464,60 +537,49 @@
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🏡 15:40 - 16:40</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🏡 15:40 – 16:40</span>
               <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 60 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">美山茅葺之里</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">日本三大茅草屋聚落之一，建議把握 17:00 商店打烊前與日落前夕拍照散步。</p>
+            <h3 class="text-base font-bold text-slate-900">美山かやぶきの里（茅葺之里）</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">冬季商店約 17:00 陸續打烊、日落早，建議控制時間。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Miyama+Kayabuki+no+Sato" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Miyama+Kayabuki+no+Sato" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('京都府南丹市美山町北', '美山茅葺之里地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
+        <!-- 6. 華爾道夫入住 -->
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0B192C] border-2 border-[#D4AF37]"></span>
-          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">🚌 16:40 - 18:30</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">約 1 小時 50 分</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900">包車移動｜美山茅葺之里 → 大阪華爾道夫酒店</h3>
-            <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/dir/%E6%97%A5%E6%9C%AC,+%E5%85%B5%E5%BA%AB%E7%9C%8C%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA%E6%B9%AF%E5%B3%B6469,+%E5%9F%8E%E5%B4%8E%E6%BA%AB%E6%B3%89+%E8%A5%BF%E6%9D%91%E5%B1%8B%E6%9C%AC%E9%A4%A8/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA%EF%BC%95%E2%88%9254,+%E5%A4%A7%E9%98%AA%E8%8F%AF%E7%88%BE%E9%81%93%E5%A4%AB%E9%85%92%E5%BA%97/data=!4m14!4m13!1m5!1m1!19sChIJXSuMMzfI_18RNkmy3ZthqYs!2m2!1d134.8056167!2d35.62535!1m5!1m1!19sChIJ5YDVAwDnAGARnv2oTYJOmo0!2m2!1d135.4915437!2d34.702993!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">🗺 西村屋→華爾道夫參考路線 (165 km / 2h18m)</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 華爾道夫入住 -->
-        <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0B192C]"></span>
-          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200 space-y-2.5">
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0f172a]"></span>
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200 space-y-2">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">🏨 18:30 入住</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">AMEX 代號 AXTECI · 連通房</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">🏨 ~18:40 入住</span>
+              <button onclick="copyText('AXTECI', '華爾道夫訂位代號')" class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 font-mono">訂位代號 AXTECI 📋</button>
             </div>
             <h3 class="text-base font-bold text-slate-900">大阪華爾道夫酒店 Waldorf Astoria Osaka</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              確認號 <strong class="font-mono">3123476497</strong>（King Premier 53㎡）＋ <strong class="font-mono">3120510492</strong>（2 Queen Premier 53㎡）｜<strong>已確認連通房</strong>｜兩晚合計 <strong>¥637,932</strong> 含稅費｜FHR 享每日 4 客免費早餐、16:00 延遲退房、兩房合計 <strong>USD $600</strong> 餐飲/SPA 額度。
+              已確認連通雙房：<strong>King Premier 53㎡</strong>（`3123476497`）＋ <strong>2 Queen Premier 53㎡</strong>（`3120510492`）。攜帶 AMEX Centurion 黑卡實體卡辦理入住以享 FHR 禮遇。
             </p>
-            <div class="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-xs text-amber-950 leading-relaxed">
-              ⚠️ <strong>19:00 晚餐動線精準提示：</strong>飯店距離北新地「月波」駕車約 <strong>9 分鐘（1.8 km）</strong>／步行約 <strong>22 分鐘（1.5 km）</strong>。建議二選一：① <strong>最省時方案：</strong>請青鳥包車司機於 18:30 先送 9 位用餐者至北新地「月波」門口下車，再將行李與其餘 4 位載往華爾道夫酒店 Check-in；② <strong>飯店轉乘方案：</strong>若先全員進飯店放行李，須於 18:40 前辦妥並分乘 2–3 台計程車趕赴 19:00 入席！
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <button onclick="copyText('Grand Green Osaka South Tower, 5-54 Ofukacho, Kita-ku, Osaka 530-0011', '華爾道夫地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製日文地址</button>
+            <p class="text-xs text-slate-500">
+              地址：Grand Green Osaka South Tower, 5-54 Ofukacho, Kita-ku, Osaka 530-0011｜電話：+81-6-7655-7111<br/>
+              註：西村屋直達華爾道夫約 165 km（約 2 小時 18 分），繞行三景點請留意當日總里程 300 km 上限。
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="https://www.google.com/maps/search/?api=1&query=Waldorf+Astoria+Osaka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('Grand Green Osaka South Tower, 5-54 Ofukacho, Kita-ku, Osaka 530-0011', '華爾道夫地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
               <a href="tel:+81676557111" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📞 +81-6-7655-7111</a>
             </div>
           </div>
         </div>
 
-        <!-- ★ 2/8 晚餐卡片：北新地・月波（重點新增！） ★ -->
+        <!-- 7. 北新地・月波 -->
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-4 h-4 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158] shadow"></span>
+          <span class="absolute -left-[27px] top-5 w-4 h-4 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E] shadow"></span>
           <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-[#D4AF37] space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-[#FCE7EA] text-[#7F1D1D]">
-                🍴 19:00 - 21:30
+                🍴 19:00 – 21:30
               </span>
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">
                 ⏱ 建議停留 2.5 小時 (150分)
@@ -525,71 +587,58 @@
             </div>
 
             <div>
-              <h3 class="text-lg font-bold text-slate-900">北新地・月波（醍醐コース 本松葉蟹無菜單料理）</h3>
+              <h3 class="text-lg font-bold text-slate-900">北新地・月波（Tsukinami）</h3>
               <div class="flex flex-wrap gap-1.5 mt-2">
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">食べログ予約確定</span>
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-800 font-mono">預約編號：5CSR2AHC4M</span>
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-50 text-blue-900">9名様</span>
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-900">カウンター [禁煙]</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">食べログ預約確認</span>
+                <button onclick="copyText('5CSR2AHC4M', '月波預約編號')" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-800 font-mono">預約編號 5CSR2AHC4M 📋</button>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-50 text-[#1e3a8a]">9 名様｜カウンター［禁煙］</span>
               </div>
             </div>
 
-            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              嚴選本松葉蟹與稀有季節食材的頂級無菜單 Omakase 套餐（<strong>醍醐コース</strong>）。22:30 最後點餐、23:00 閉店。
-            </p>
-
-            <!-- 費用試算小卡 -->
             <div class="rounded-xl bg-[#FDF9EE] border border-[#D4AF37]/50 p-3.5 text-xs sm:text-sm space-y-1">
-              <div class="font-bold text-[#78350F]">💴 費用試算（酒水另計・無チャージ料・吧檯無個室料）</div>
-              <p class="text-slate-700">單人 <strong>¥30,000（税抜）</strong>｜另加消費稅 10% 及服務費 10% → <strong>預估含稅及服務費約 ¥36,300/人</strong>（1.1×1.1 計）</p>
-              <p class="text-slate-900 font-semibold">9 人合計約 ¥326,700（以 30,000×1.2 計則約 ¥324,000；實際以現場帳單為準）</p>
+              <p><strong>套餐：【醍醐コース】</strong> 本松葉蟹與希少食材特別おまかせ套餐 <strong>¥30,000／人（未稅）</strong></p>
+              <p><strong>稅費與服務費：</strong>消費稅 10% ＋ 服務費 10%（另計，飲品另計；預估含稅服約 <strong>¥36,000–¥36,300／人</strong>，9 人約 <strong>¥324,000–¥326,700</strong>）</p>
+              <p class="text-xs text-slate-600">個室料備註（目前為吧檯席無個室料）：4 名用 ¥4,000、6 名用 ¥6,000、10–12 名用 2 間 ¥10,000</p>
             </div>
 
-            <!-- 關鍵提醒 -->
             <ul class="space-y-1.5 text-xs text-slate-700 bg-slate-50 rounded-xl border border-slate-200 p-3.5 leading-relaxed">
-              <li>👥 <strong>人數確認：</strong>團體總人數為 13 位（7大6小），此訂位為 <strong>9 位</strong>，請提前確認其餘 4 位（如小孩或親友）的晚餐安排。</li>
-              <li>🍽 <strong>過敏／忌口問卷空白：</strong>預約單 Q1 目前未填寫，出發前若有忌口或過敏食材請提前致電店家（06-4797-7776）通知。</li>
-              <li>⚠️ <strong>取消規定：</strong>前日取消 <strong>50%</strong>｜當日取消（有聯絡／無聯絡）<strong>100%</strong>（以套餐費用計）。</li>
-              <li>🚪 <strong>個室費備查（如改訂包廂）：</strong>4 名用 ¥4,000／6 名用 ¥6,000／10–12 名用（打通2室）¥10,000（繁忙期 11–12 月須 3 名以上）。</li>
-              <li>✨ <strong>預約回饋：</strong>食べログ限定 Vポイント <strong>450 pt</strong>（另依等級獲食べログスクラッチ）。</li>
+              <li>🕒 <strong>營業與取消：</strong>L.O. 22:30 / 閉店 23:00；前日 50%、当日（含無連絡）100%；來店贈食べログ限定 V ポイント 450 pt。</li>
+              <li>👥 <strong>人數提醒：</strong>同行共 13 位，目前預訂 9 位，需另行安排其餘 4 位晚餐。</li>
+              <li>🍽 <strong>過敏問卷：</strong>預約表單的過敏/不吃食材問卷（Q1）尚未填寫，若有禁忌請提前致電 <span class="font-mono font-semibold">06-4797-7776</span> 告知。</li>
             </ul>
 
-            <p class="text-xs text-slate-500">
-              地址：<span class="font-medium text-slate-700">大阪府大阪市北区曽根崎新地1-7-6 新日本新地ビル東館 1F</span>｜電話：<span class="font-mono text-slate-700">06-4797-7776</span>
-            </p>
+            <p class="text-xs text-slate-500">地址：大阪府大阪市北区曽根崎新地1-7-6 新日本新地ビル東館 1F</p>
 
             <div class="flex flex-wrap gap-2 pt-1">
-              <a href="https://www.google.com/maps/dir/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA%EF%BC%95%E2%88%9254,+%E5%A4%A7%E9%98%AA%E8%8F%AF%E7%88%BE%E9%81%93%E5%A4%AB%E9%85%92%E5%BA%97/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%9B%BE%E6%A0%B9%E5%B4%8E%E6%96%B0%E5%9C%B0%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%97%E2%88%926+%E6%96%B0%E6%97%A5%E6%9C%AC%E6%96%B0%E5%9C%B0%E3%83%93%E3%83%AB%E6%9D%B1%E9%A4%A8+1F,+Japanese+Restaurant+%22Geppe%22/data=!4m14!4m13!1m5!1m1!19sChIJ5YDVAwDnAGARnv2oTYJOmo0!2m2!1d135.4915437!2d34.702993!1m5!1m1!19sChIJYR6z4e3mAGARIXfSk_68CD8!2m2!1d135.5001582!2d34.6973163!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">🚗 月波駕車導航（9分・1.8km）</a>
-              <a href="https://www.google.com/maps/dir/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA%EF%BC%95%E2%88%9254,+%E5%A4%A7%E9%98%AA%E8%8F%AF%E7%88%BE%E9%81%93%E5%A4%AB%E9%85%92%E5%BA%97/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%9B%BE%E6%A0%B9%E5%B4%8E%E6%96%B0%E5%9C%B0%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%97%E2%88%926+%E6%96%B0%E6%97%A5%E6%9C%AC%E6%96%B0%E5%9C%B0%E3%83%93%E3%83%AB%E6%9D%B1%E9%A4%A8+1F,+Japanese+Restaurant+%22Geppe%22/data=!4m14!4m13!1m5!1m1!19sChIJ5YDVAwDnAGARnv2oTYJOmo0!2m2!1d135.4915437!2d34.702993!1m5!1m1!19sChIJYR6z4e3mAGARIXfSk_68CD8!2m2!1d135.5001582!2d34.6973163!3e2?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#13294B] text-white hover:bg-[#1E3A5F] transition">🚶 月波步行導航（22分・1.5km）</a>
+              <a href="https://www.google.com/maps/dir/?api=1&origin=Waldorf+Astoria+Osaka&destination=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%9B%BE%E6%A0%B9%E5%B4%8E%E6%96%B0%E5%9C%B01-7-6+%E6%9C%88%E6%B3%A2&travelmode=driving" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">🚗 駕車導航</a>
+              <a href="https://www.google.com/maps/dir/?api=1&origin=Waldorf+Astoria+Osaka&destination=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%9B%BE%E6%A0%B9%E5%B4%8E%E6%96%B0%E5%9C%B01-7-6+%E6%9C%88%E6%B3%A2&travelmode=walking" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#1e3a8a] text-white hover:bg-[#1d4ed8] transition">🚶 步行導航</a>
+              <button onclick="copyText('大阪府大阪市北区曽根崎新地1-7-6 新日本新地ビル東館 1F', '月波地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
               <button onclick="copyText('5CSR2AHC4M', '月波預約編號')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製預約編號</button>
-              <button onclick="copyText('大阪府大阪市北区曽根崎新地1-7-6 新日本新地ビル東館 1F', '月波日文地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製日文地址</button>
-              <a href="tel:0647977776" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📞 06-4797-7776</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== D4｜2/9（二）梅田慢活 & 特色晚餐 ==================== -->
+    <!-- ==================== D4｜2/9（二） ==================== -->
     <section id="panel-d4" class="tab-panel space-y-4">
       <div class="hero-gradient text-white rounded-2xl p-5 shadow-md border-b-4 border-[#D4AF37]">
-        <div class="text-xs font-bold text-[#E5C158] tracking-wider">D4 · 2027/02/09（二）</div>
-        <h2 class="font-serif-tc text-xl font-bold mt-1">梅田 Grand Green Osaka 慢活購物 &amp; AMEX FHR 體驗</h2>
-        <p class="text-xs sm:text-sm text-slate-200 mt-2.5 bg-white/10 rounded-xl px-3.5 py-2">
-          無包車全日自由活動（享受華爾道夫酒店設施、步行／地鐵／計程車梅田悠閒漫遊）。
+        <div class="text-xs font-bold text-[#F3D97E] tracking-wider">D4 · 2027/02/09（二）</div>
+        <h2 class="font-serif-tc text-xl font-bold mt-1">梅田 Grand Green Osaka 慢活購物 &amp; FHR 體驗</h2>
+        <p class="text-xs sm:text-sm text-slate-100 mt-2.5 bg-white/10 rounded-xl px-3.5 py-2">
+          本日無包車｜梅田慢活步行／地鐵／計程車移動。
         </p>
       </div>
 
       <div class="relative timeline-line pl-8 space-y-4">
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍳 08:00 - 10:00</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 1.5 小時</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍳 08:30 – 10:00</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">華爾道夫酒店早餐</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">FHR 禮遇含每日每房 2 客免費早餐，2 房共 <strong>4 客</strong>；第 5 位依現場規定另計。</p>
+            <h3 class="text-base font-bold text-slate-900">飯店早餐</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">AMEX Centurion FHR 禮遇每日兩房共 4 客免費，其餘人數現場加購。</p>
           </div>
         </div>
 
@@ -597,44 +646,45 @@
           <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-emerald-600 border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🛍 10:30 - 13:00</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 2.5 小時</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900">🛍 10:30 – 13:00</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 2.5 小時 (150分)</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">Grand Green Osaka 梅北公園・LUCUA / Grand Front Osaka 逛街採買</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">飯店直結梅田核心商圈，室內外連廊便利。</p>
+            <h3 class="text-base font-bold text-slate-900">Grand Green Osaka ＆梅田商圈慢活購物</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">大丸／阪急百貨／LUCUA／Grand Front Osaka。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Grand+Green+Osaka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Grand+Green+Osaka" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
+              <button onclick="copyText('大阪府大阪市北区大深町', 'Grand Green Osaka 地址')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">📋 複製地址</button>
             </div>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 13:00 - 14:30</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 1.5 小時</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍴 13:00 – 14:30</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 90 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">梅田百貨美食街／自選午餐</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">阪急梅田本店、阪神梅田本店美食街或周邊人氣名店。</p>
+            <h3 class="text-base font-bold text-slate-900">梅田精選午餐</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">自由安排或飯店 Jolie French Brasserie。</p>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0B192C]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0f172a]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">☕ 15:00 - 17:30</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 2.5 小時</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-[#D4AF37]/50">☕ 15:00 – 17:00</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 2 小時 (120分)</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">華爾道夫 Peacock Alley 下午茶／館內 Spa 療程 悠閒體驗</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">充分使用 Centurion FHR 兩房合計 <strong>USD $600</strong> 餐飲與 Spa 折抵額度！（適用：Jolie French Brasserie、Peacock Alley、Tsukimi Japanese Restaurant、Canes &amp; Tales Bar、In-room dining、Minibar、Spa 療程）。</p>
+            <h3 class="text-base font-bold text-slate-900">飯店下午茶 / Spa 療程</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">使用兩房合計 <strong>USD $600</strong> 餐飲/Spa 消費折抵額度：Jolie French Brasserie、Peacock Alley、Tsukimi、Canes &amp; Tales Bar、客房餐飲、Minibar、Spa 療程。</p>
           </div>
         </div>
 
-        <!-- ★ 2/9 大阪特色晚餐卡片（一字不差保留） ★ -->
+        <!-- 5. 大阪特色晚餐（保留原截圖設計與文案） -->
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-4 h-4 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158] shadow"></span>
+          <span class="absolute -left-[27px] top-5 w-4 h-4 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E] shadow"></span>
           <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-[#D4AF37]/60">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-[#FCE7EA] text-[#7F1D1D]">
@@ -649,258 +699,248 @@
               可選擇館內頂級日本料理 Tsukimi（月見）（繼續折抵 FHR 額度），或步行至梅田北新地體驗和牛鐵板燒、懷石料理或米其林星級精緻串炸（13 人團體建議提前請 AMEX 黑卡秘書協助預訂包廂）。
             </p>
             <div class="flex flex-wrap gap-2.5 mt-4">
-              <a href="https://www.google.com/maps/dir/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA%EF%BC%95%E2%88%9254,+%E5%A4%A7%E9%98%AA%E8%8F%AF%E7%88%BE%E9%81%93%E5%A4%AB%E9%85%92%E5%BA%97/%E6%97%A5%E6%9C%AC,+%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B0%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%93%E2%88%921,+%E5%8C%97%E6%96%B0%E5%9C%B0%E7%AB%99/data=!4m14!4m13!1m5!1m1!19sChIJ5YDVAwDnAGARnv2oTYJOmo0!2m2!1d135.4915437!2d34.702993!1m5!1m1!19sChIJRcIjfe3mAGARyfyG6oGPTew!2m2!1d135.4969606!2d34.6983538!3e2?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition shadow-sm">📍 北新地美食區導航</a>
-              <button onclick="copyText('大阪府大阪市北区梅田1丁目3-1 北新地站 / 曾根崎新地', '北新地地址')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-800 hover:bg-slate-200 transition border border-slate-200">📋 複製地址</button>
+              <a href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%96%B0%E5%9C%B0+%E5%A4%A7%E9%98%AA" target="_blank" rel="noopener" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition shadow-sm">📍 北新地美食區導航</a>
+              <button onclick="copyText('大阪府大阪市北区曽根崎新地', '北新地地址')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-800 hover:bg-slate-200 transition border border-slate-200">📋 複製地址</button>
             </div>
-            <div class="mt-3.5 rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-2.5 text-xs text-slate-600 leading-relaxed space-y-1">
-              <p>• <strong>13 人包廂提示：</strong>北新地米其林串炸多為吧檯座位，較難容納 13 人同桌；懷石與鐵板燒也建議提前確認是否拆桌或包廂低消。</p>
-              <p>• <strong>連續兩晚區位提醒：</strong>2/8 已預訂北新地「月波」（本松葉蟹無菜單），2/9 若想免去重複搭車移動並最大化使用 FHR <strong>USD $600</strong> 額度，可優先評估館內 <strong>Tsukimi（月見）</strong>並確認跨房合併折抵規定。</p>
-            </div>
+            <p class="mt-3 text-xs text-slate-500 leading-relaxed">
+              ※ 北新地米其林串炸／鐵板燒多以吧檯席為主，13 人團體建議預留拆桌或備案；館內 Tsukimi 折抵跨房合併規則請先與櫃檯確認。
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== D5｜2/10（三）返程台北 ==================== -->
+    <!-- ==================== D5｜2/10（三） ==================== -->
     <section id="panel-d5" class="tab-panel space-y-4">
       <div class="hero-gradient text-white rounded-2xl p-5 shadow-md border-b-4 border-[#D4AF37]">
-        <div class="text-xs font-bold text-[#E5C158] tracking-wider">D5 · 2027/02/10（三）</div>
-        <h2 class="font-serif-tc text-xl font-bold mt-1">大阪華爾道夫 → 關西機場 → 返回台北</h2>
-        <p class="text-xs sm:text-sm text-amber-200 mt-2.5 bg-amber-500/20 border border-amber-300/40 rounded-xl px-3.5 py-2">
-          ⚠️ <strong>送機提醒：</strong>青鳥包車合約僅至 2/8，請務必提前另行預約 2/10 往關西機場（13 人＋15 件大行李）的送機車輛或改搭 JR HARUKA 特急！
+        <div class="text-xs font-bold text-[#F3D97E] tracking-wider">D5 · 2027/02/10（三）</div>
+        <h2 class="font-serif-tc text-xl font-bold mt-1">大阪華爾道夫 → 關西機場 KIX T1 → 返回台北</h2>
+        <p class="text-xs sm:text-sm text-amber-100 mt-2.5 bg-amber-500/20 border border-amber-300/40 rounded-xl px-3.5 py-2">
+          ⚠️ 本日無包車｜13 人＋15 件大行李返程送機交通尚未納入青鳥 2/6–2/8 合約，請提早另訂送機專車或分車前往機場。
         </p>
       </div>
 
       <div class="relative timeline-line pl-8 space-y-4">
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#E5C158]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#7F1D1D] border-2 border-[#F3D97E]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍳 07:30 - 09:00</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 建議停留 1.5 小時</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FCE7EA] text-[#7F1D1D]">🍳 07:30 – 08:30</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">華爾道夫酒店早餐＆整理退房</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">雖 FHR 保證可延遲退房至 16:00，但因 BR131 12:55 起飛，建議 <strong>09:15–09:30</strong> 完成退房出發。</p>
+            <h3 class="text-base font-bold text-slate-900">飯店早餐＆退房整理行李</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">FHR 禮遇原含保證延遲退房 16:00，今日因航班較早，預計約 09:00 退房。</p>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0B192C] border-2 border-[#D4AF37]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0f172a] border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">🚐 09:30 - 10:35</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 交通約 60-65 分</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">🚐 09:00 – 10:15</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">前往關西國際機場第一航廈（KIX T1）</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">包車／專車接送或由 JR 大阪站搭乘 HARUKA 特急，預留充裕報到與免稅採買時間。</p>
+            <h3 class="text-base font-bold text-slate-900">前往關西國際機場 KIX T1</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">約 50–70 分鐘，視交通狀況預留緩衝；可選專車接送或 Haruka。</p>
             <div class="flex flex-wrap gap-2 mt-3">
-              <a href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0B192C] text-white hover:bg-[#1E3A5F] transition">📍 Google Maps 導航</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0f172a] text-white hover:bg-[#1e3a8a] transition">📍 Google Maps 導航</a>
             </div>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0B192C] border-2 border-[#D4AF37]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#0f172a] border-2 border-[#D4AF37]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">🛫 10:35 - 12:55</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">🛫 10:15 – 12:55</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">辦理登機報到、託運行李（2PC）、出境與機場免稅店採買</h3>
+            <h3 class="text-base font-bold text-slate-900">抵達機場報到、通關與免稅店採購</h3>
           </div>
         </div>
 
         <div class="relative">
-          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0B192C]"></span>
+          <span class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-[#D4AF37] border-2 border-[#0f172a]"></span>
           <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-900">✈️ 12:55 - 15:05</span>
-              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">⏱ 航程 3 小時 10 分</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-[#1e3a8a]">✈️ 12:55 – 15:05</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#78350F] border border-[#F59E0B]">航程約 3 小時 10 分</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900">長榮航空 BR131（KIX T1 → TPE T2）</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">訂位代號 <strong>DY27JJ</strong>，免費託運行李 <strong>2PC</strong>，平安返抵台北。</p>
+            <h3 class="text-base font-bold text-slate-900">關西機場 KIX T1 → 台北 TPE T2（長榮航空 BR131）</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">平安返抵台北桃園國際機場第二航廈。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 分頁 6：憑證・包車・預算 ==================== -->
+    <!-- ==================== 憑證・包車・預算 ==================== -->
     <section id="panel-vouchers" class="tab-panel space-y-5">
 
-      <!-- 1. 完整預訂憑證總覽卡片網格 -->
-      <div class="grid md:grid-cols-2 gap-4">
-        <!-- 長榮航空 -->
-        <div class="bg-white rounded-2xl p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200 space-y-2 text-xs sm:text-sm">
-          <div class="flex items-center justify-between gap-2">
-            <h3 class="font-bold text-base text-slate-900">✈️ 長榮航空 EVA Air 電子機票</h3>
-            <button onclick="copyText('DY27JJ', '訂位代號')" class="px-2.5 py-0.5 rounded-full bg-slate-100 font-mono text-xs font-bold">DY27JJ</button>
+      <!-- 第 1 區：三大住宿憑證 -->
+      <div class="space-y-3">
+        <h2 class="font-serif-tc text-lg font-bold text-slate-900">🏨 住宿憑證（3 間）</h2>
+        <div class="grid md:grid-cols-2 gap-4">
+          <!-- 炭平 -->
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-2 text-xs sm:text-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base text-slate-900">間人温泉 炭平（2/6 1泊）</h3>
+              <button onclick="copyText('27584', '炭平預約號')" class="px-2.5 py-0.5 rounded-full bg-slate-100 font-mono text-xs font-bold">27584 📋</button>
+            </div>
+            <p>受付 2026/05/15｜現地決済｜海天一色和洋室10帖</p>
+            <p>晚餐：19:45【傳統活がに料理：松】｜合計 <strong>¥579,250</strong>（含稅服入湯稅）</p>
+            <p class="text-xs text-slate-600">取消：7日前 30%、前日 50%、当日/不泊 100%。城島別邸未就學児不可；過敏 3 日前通知。</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="https://www.google.com/maps/search/?api=1&query=Taiza+Onsen+Sumihei+Kyoto" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-[#0f172a] text-white text-xs font-semibold">📍 導航</a>
+              <button onclick="copyText('〒627-0201 京都府京丹後市丹後町間人3718', '炭平地址')" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📋 複製地址</button>
+              <a href="tel:+81772750005" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📞 +81 772-75-0005</a>
+            </div>
           </div>
-          <p><strong>去程 BR132：</strong>2027/02/06 08:20 TPE T2 → 11:55 KIX T1</p>
-          <p><strong>回程 BR131：</strong>2027/02/10 12:55 KIX T1 → 15:05 TPE T2</p>
-          <p><strong>機票號碼：</strong><button onclick="copyText('695 2465444381', '機票號碼')" class="font-mono underline">695 2465444381</button></p>
-          <p><strong>會員編號：</strong><button onclick="copyText('3316006153', '會員編號')" class="font-mono underline">3316006153</button>｜<strong>免費託運行李：</strong>2PC</p>
-          <p class="text-xs text-slate-500">開票日 2026/05/14｜票面價 TWD 69,300、稅額 TWD 6,401（PD 已付）、實付收據合計 <strong>TWD 4,899 (EXT)</strong></p>
-        </div>
 
-        <!-- 炭平 -->
-        <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-2 text-xs sm:text-sm">
-          <div class="flex items-center justify-between gap-2">
-            <h3 class="font-bold text-base text-slate-900">🏨 間人温泉 炭平（2/6 1晚）</h3>
-            <button onclick="copyText('27584', '炭平預約號')" class="px-2.5 py-0.5 rounded-full bg-slate-100 font-mono text-xs font-bold">27584</button>
+          <!-- 西村屋本館 -->
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-2 text-xs sm:text-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base text-slate-900">城崎溫泉 西村屋本館（2/7 1泊）</h3>
+              <button onclick="copyText('43888', '西村屋預約號')" class="px-2.5 py-0.5 rounded-full bg-slate-100 font-mono text-xs font-bold">43888 📋</button>
+            </div>
+            <p>受付 2026/08/15｜現地決済｜半露天風呂付き特別室【松】禁煙</p>
+            <p>特選會席『但馬の賛』｜早餐 07:45｜合計 <strong>¥529,850</strong>（含入湯稅 ¥750，另付入浴料 ¥280/名）</p>
+            <p class="text-xs text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-lg px-2.5 py-1.5">✨ STAYNAVI 豐岡市ふるさと納税 30% 電子返禮券適用（須保持現地決済）。</p>
+            <p class="text-xs text-slate-600">取消：8–21日前 10%、2–7日前 30%、前日 50%、当日/不泊 100%。</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="https://www.google.com/maps/search/?api=1&query=Nishimuraya+Honkan+Kinosaki" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-[#0f172a] text-white text-xs font-semibold">📍 導航</a>
+              <button onclick="copyText('〒669-6101 兵庫県豊岡市城崎町湯島469', '西村屋地址')" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📋 複製地址</button>
+              <a href="tel:+81796322211" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📞 +81 796-32-2211</a>
+            </div>
           </div>
-          <p><strong>房型：</strong>海天一色 和洋室10帖 × 2房 5位｜<strong>總額：¥579,250</strong>（現地決済）</p>
-          <p><strong>晚餐：</strong>本館 19:45（伝統活がに料理：松）</p>
-          <p class="text-slate-600">取消規則：7日前30%、前日50%、當日100%</p>
-          <div class="flex flex-wrap gap-2 pt-1">
-            <button onclick="copyText('〒627-0201 京都府京丹後市丹後町間人3718', '炭平地址')" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📋 複製地址</button>
-            <a href="tel:+81772750005" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📞 +81 772-75-0005</a>
-          </div>
-        </div>
 
-        <!-- 西村屋本館 -->
-        <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-2 text-xs sm:text-sm">
-          <div class="flex items-center justify-between gap-2">
-            <h3 class="font-bold text-base text-slate-900">♨️ 城崎溫泉 西村屋本館（2/7 1晚）</h3>
-            <button onclick="copyText('43888', '西村屋預約號')" class="px-2.5 py-0.5 rounded-full bg-slate-100 font-mono text-xs font-bold">43888</button>
-          </div>
-          <p><strong>房型：</strong>特別室松の間（禁煙）5位｜<strong>總額：¥529,850</strong>（含入湯稅 ¥750；現場另付入浴料 ¥1,400）｜現地決済</p>
-          <p><strong>朝食：</strong>和食 07:45～｜Check-out 11:00</p>
-          <p class="text-emerald-800 text-xs">✨ 支援豐岡市故鄉納稅 STAYNAVI 30% 電子返禮券（現地決済適用）</p>
-          <p class="text-slate-600 text-xs">取消規則：8–21日前10%、2–7日前30%、前日50%、當日100%</p>
-          <div class="flex flex-wrap gap-2 pt-1">
-            <button onclick="copyText('〒669-6101 兵庫県豊岡市城崎町湯島469', '西村屋地址')" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📋 複製地址</button>
-            <a href="tel:0796324895" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📞 0796-32-4895</a>
-          </div>
-        </div>
-
-        <!-- 華爾道夫 -->
-        <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-2 text-xs sm:text-sm">
-          <div class="flex items-center justify-between gap-2">
-            <h3 class="font-bold text-base text-slate-900">🏙 大阪華爾道夫酒店（2/8–10 2晚）</h3>
-            <button onclick="copyText('AXTECI', 'AMEX 代號')" class="px-2.5 py-0.5 rounded-full bg-slate-100 font-mono text-xs font-bold">AXTECI</button>
-          </div>
-          <p><strong>房客編號：</strong>577254667｜<strong>公司碼：</strong>2656230（連通房已確認）</p>
-          <p><strong>確認號1：</strong>3123476497（King Premier ¥294,937）<br/><strong>確認號2：</strong>3120510492（2 Queen Premier ¥342,995）</p>
-          <p><strong>兩房合計：¥637,932</strong>｜取消截止：2027/02/06 00:00 JST</p>
-          <p class="text-xs text-slate-600">AMEX Centurion 黑卡 FHR：每日4客早餐、12:00提早入住視房況、保證16:00延退、兩房合計 <strong>USD $600</strong> 餐飲/SPA 額度。</p>
-          <div class="flex flex-wrap gap-2 pt-1">
-            <button onclick="copyText('Grand Green Osaka South Tower, 5-54 Ofukacho, Kita-ku, Osaka 530-0011', '華爾道夫地址')" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📋 複製地址</button>
-            <a href="tel:+81676557111" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📞 +81-6-7655-7111</a>
+          <!-- 華爾道夫 -->
+          <div class="bg-white rounded-2xl p-5 shadow-sm border-l-4 border-[#D4AF37] border-t border-r border-b border-slate-200 space-y-2 text-xs sm:text-sm md:col-span-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-bold text-base text-slate-900">大阪華爾道夫酒店 Waldorf Astoria Osaka（2/8–2/10 2泊）</h3>
+              <button onclick="copyText('AXTECI', '華爾道夫代號')" class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 font-mono text-xs font-bold">AXTECI 📋</button>
+            </div>
+            <p>已確認連通雙房｜房 1 King Premier <span class="font-mono font-semibold">3123476497</span> <strong>¥294,937</strong>｜房 2 2 Queen Premier <span class="font-mono font-semibold">3120510492</span> <strong>¥342,995</strong>｜兩房合計 <strong>¥637,932</strong> 含稅費</p>
+            <p>常客 <span class="font-mono">577254667</span> / 公司 <span class="font-mono">2656230</span>｜取消截止 <span class="font-mono font-semibold">2027/02/06 00:00</span> 當地時間</p>
+            <p class="text-xs text-slate-700 bg-[#FDF9EE] border border-[#D4AF37]/50 rounded-lg px-3 py-2">
+              <strong>AMEX Centurion FHR 禮遇：</strong>兩房每日 4 客免費早餐、中午彈性入住、16:00 延遲退房、兩房合計 <strong>USD $600</strong> 餐飲/SPA 額度（需持實體卡辦理入住）。
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="https://www.google.com/maps/search/?api=1&query=Waldorf+Astoria+Osaka" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-[#0f172a] text-white text-xs font-semibold">📍 導航</a>
+              <button onclick="copyText('Grand Green Osaka South Tower, 5-54 Ofukacho, Kita-ku, Osaka 530-0011', '華爾道夫地址')" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📋 複製地址</button>
+              <a href="tel:+81676557111" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📞 +81-6-7655-7111</a>
+            </div>
           </div>
         </div>
+      </div>
 
-        <!-- 北新地・月波（新增憑證！） -->
+      <!-- 第 2 區：餐飲憑證 -->
+      <div class="space-y-3">
+        <h2 class="font-serif-tc text-lg font-bold text-slate-900">🍴 餐飲憑證</h2>
         <div class="bg-white rounded-2xl p-5 shadow-sm border-2 border-[#D4AF37] space-y-2 text-xs sm:text-sm">
-          <div class="flex items-center justify-between gap-2">
-            <h3 class="font-bold text-base text-slate-900">🦀 北新地・月波（2/8 晚餐・新增）</h3>
-            <button onclick="copyText('5CSR2AHC4M', '月波預約號')" class="px-2.5 py-0.5 rounded-full bg-[#FCE7EA] text-[#7F1D1D] font-mono text-xs font-bold">5CSR2AHC4M</button>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-base text-slate-900">2/8 晚餐：北新地・月波</h3>
+            <button onclick="copyText('5CSR2AHC4M', '月波預約號')" class="px-2.5 py-0.5 rounded-full bg-[#FCE7EA] text-[#7F1D1D] font-mono text-xs font-bold">5CSR2AHC4M 📋</button>
           </div>
-          <p><strong>食べログ預約確定：</strong>2026/12/17 11:57｜2027/02/08（一）19:00〜（2.5h）</p>
-          <p><strong>人數與座位：</strong>9名様｜吧檯席 [禁煙]｜【醍醐コース】未稅 ¥30,000/人</p>
-          <p><strong>預估含稅服費：</strong>¥36,300/人（9位約 <strong>¥326,700</strong>，酒水另計）</p>
-          <p class="text-xs text-slate-600">Q1 過敏問卷待補｜特典 450 pt｜取消規則：前日50%、當日100%</p>
+          <p>2/8 19:00｜9 名様吧檯席禁煙｜醍醐コース <strong>¥30,000/人未稅</strong>｜稅 10% + 服費 10% 另計（飲品另計）</p>
+          <p class="text-xs text-slate-600">個室料價目參考：4 名用 ¥4,000、6 名用 ¥6,000、10–12 名用 2 間 ¥10,000｜L.O. 22:30｜前日 50% / 当日 100%｜V ポイント 450 pt｜提醒過敏問卷（Q1）與另 4 位安排。</p>
+          <p class="text-xs text-slate-500">大阪府大阪市北区曽根崎新地1-7-6 新日本新地ビル東館 1F｜電話 06-4797-7776</p>
           <div class="flex flex-wrap gap-2 pt-1">
             <button onclick="copyText('大阪府大阪市北区曽根崎新地1-7-6 新日本新地ビル東館 1F', '月波地址')" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📋 複製地址</button>
             <a href="tel:0647977776" class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold">📞 06-4797-7776</a>
           </div>
         </div>
+      </div>
 
-        <!-- 青鳥日本包車 -->
-        <div class="bg-white rounded-2xl p-5 shadow-sm border-l-4 border-[#1E3A5F] border-t border-r border-b border-slate-200 space-y-2 text-xs sm:text-sm">
-          <div class="flex items-center justify-between gap-2">
-            <h3 class="font-bold text-base text-slate-900">🚌 青鳥日本包車（2/6–2/8 考斯特）</h3>
-            <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-xs font-bold">13人＋15件行李</span>
-          </div>
-          <p><strong>下單日：</strong>2026/08/18｜客服：Murphy &amp; Abby</p>
-          <p><strong>總額：NT$ 79,500</strong>（訂金 39,750／<strong>尾款 39,750，2027/01/06 前付清</strong>）</p>
-          <p><strong>匯款：</strong>元心旅行社有限公司／台新 (812) 大墩分行／<button onclick="copyText('2076-010-000-1848', '匯款帳號')" class="font-mono underline font-semibold">2076-010-000-1848</button></p>
-          <p class="text-xs text-slate-600">含中文司機餐宿、油資過路停車、乘客險。不含超時 ¥10,000/hr、門票、20:00–08:00 夜間加成。每日上限 10h/300km、接機等候 90 分、車內僅飲水禁飲食、出發前兩週不可改地區。</p>
+      <!-- 第 3 區：青鳥日本包車合約 -->
+      <div class="space-y-3">
+        <h2 class="font-serif-tc text-lg font-bold text-slate-900">🚌 青鳥日本包車合約（綠牌考斯特小巴）</h2>
+        <div class="bg-white rounded-2xl p-5 shadow-sm border-l-4 border-[#1e3a8a] border-t border-r border-b border-slate-200 space-y-2 text-xs sm:text-sm">
+          <p><strong>訂單：</strong><code>&lt;BBC&gt;0206-0208關西綠牌考斯特-鄭世傑訂購單</code>｜元心旅行社有限公司｜客服 Murphy &amp; Abby｜下單日 2026/08/18</p>
+          <p><strong>載客行李：</strong>大人 7 位 + 小孩 6 位（共 13 位）｜15 個 28–30 吋行李｜安全座椅：否</p>
+          <p><strong>費用明細：</strong>2/6 NT$27,900、2/7 NT$25,800、2/8 NT$25,800，總額 <strong>NT$79,500</strong>（訂金 50% NT$39,750｜<strong>尾款 50% NT$39,750，2027/01/06 前付清</strong>）</p>
+          <p><strong>匯款帳號：</strong>台新國際商業銀行（812）大墩分行 <button onclick="copyText('2076-010-000-1848', '匯款帳號')" class="font-mono font-bold underline">2076-010-000-1848 📋</button>｜戶名：元心旅行社有限公司</p>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            含中文司機餐宿、油資過路停車、乘客險；不含超時費（<strong>¥10,000/hr</strong>）、門票、20:00–08:00 夜間加成。每日 10 hr / 300 km 上限、落地後免費等候 90 分、車內僅飲水禁飲食。取消規定：14 日+ 5%、7–13 日 30%、3–6 日 50%、1–2 日 100%、不可抗力退 95%。
+          </p>
         </div>
       </div>
 
-      <!-- 2. 雙幣別即時預算試算器 -->
+      <!-- 第 4 區：雙幣別即時預算試算器 -->
       <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-4">
-        <h2 class="font-serif-tc text-lg font-bold text-slate-900">🧮 雙幣別即時預算試算器</h2>
+        <h2 class="font-serif-tc text-lg font-bold text-slate-900">🧮 雙幣別即時預算試算器（不含機票）</h2>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs sm:text-sm">
+        <div class="grid sm:grid-cols-3 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs sm:text-sm">
           <div>
-            <label for="rate-jpy" class="block text-xs font-semibold text-slate-600 mb-1">日圓匯率 (JPY→TWD)</label>
-            <input id="rate-jpy" type="number" step="0.005" value="0.21" oninput="recalcBudget()" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 font-mono font-semibold bg-white" />
+            <label for="rate-jpy" class="block text-xs font-semibold text-slate-600 mb-1">匯率 JPY → TWD</label>
+            <input id="rate-jpy" type="number" step="0.005" value="0.215" oninput="recalcBudget()" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 font-mono font-semibold bg-white" />
           </div>
           <div>
-            <label for="rate-usd" class="block text-xs font-semibold text-slate-600 mb-1">美元匯率 (USD→TWD)</label>
-            <input id="rate-usd" type="number" step="0.1" value="32.0" oninput="recalcBudget()" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 font-mono font-semibold bg-white" />
+            <label for="rate-usd-jpy" class="block text-xs font-semibold text-slate-600 mb-1">匯率 USD → JPY</label>
+            <input id="rate-usd-jpy" type="number" step="1" value="150" oninput="recalcBudget()" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 font-mono font-semibold bg-white" />
           </div>
           <div>
-            <label for="extra-dining-jpy" class="block text-xs font-semibold text-slate-600 mb-1">額外餐飲/門票/2/9晚餐 (JPY)</label>
-            <input id="extra-dining-jpy" type="number" step="1000" value="0" oninput="recalcBudget()" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 font-mono font-semibold bg-white" />
+            <label for="extra-jpy" class="block text-xs font-semibold text-slate-600 mb-1">自訂額外日圓（門票/2/9晚餐/購物）</label>
+            <input id="extra-jpy" type="number" step="1000" value="0" oninput="recalcBudget()" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 font-mono font-semibold bg-white" />
           </div>
-          <div>
-            <label for="extra-transfer-jpy" class="block text-xs font-semibold text-slate-600 mb-1">2/10 送機預估 (JPY)</label>
-            <input id="extra-transfer-jpy" type="number" step="1000" value="0" oninput="recalcBudget()" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 font-mono font-semibold bg-white" />
-          </div>
+        </div>
+
+        <div class="space-y-2 text-xs sm:text-sm">
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+            <span><input id="chk-sumihei" type="checkbox" checked onchange="recalcBudget()" class="mr-2 accent-[#1e3a8a]" />間人温泉 炭平</span>
+            <span class="font-mono font-bold">¥579,250</span>
+          </label>
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+            <span><input id="chk-nishimuraya" type="checkbox" checked onchange="recalcBudget()" class="mr-2 accent-[#1e3a8a]" />城崎溫泉 西村屋本館</span>
+            <span class="font-mono font-bold">¥529,850</span>
+          </label>
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+            <span><input id="chk-bathfee" type="checkbox" checked onchange="recalcBudget()" class="mr-2 accent-[#1e3a8a]" />西村屋額外入浴料（¥280 × 5）</span>
+            <span class="font-mono font-bold">¥1,400</span>
+          </label>
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-emerald-50 border border-emerald-200 cursor-pointer">
+            <span><input id="chk-staynavi" type="checkbox" onchange="recalcBudget()" class="mr-2 accent-emerald-700" />STAYNAVI 30% 估算折抵（實際依返禮券捐贈條款為準）</span>
+            <span class="font-mono font-bold text-emerald-700">-¥158,730</span>
+          </label>
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+            <span><input id="chk-waldorf" type="checkbox" checked onchange="recalcBudget()" class="mr-2 accent-[#1e3a8a]" />大阪華爾道夫酒店兩房</span>
+            <span class="font-mono font-bold">¥637,932</span>
+          </label>
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+            <span><input id="chk-tsukinami" type="checkbox" checked onchange="recalcBudget()" class="mr-2 accent-[#1e3a8a]" />2/8 晚餐 北新地・月波（9 人預估含稅服，飲品另計）</span>
+            <span class="font-mono font-bold">¥326,700</span>
+          </label>
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-emerald-50 border border-emerald-200 cursor-pointer">
+            <span><input id="chk-fhr" type="checkbox" checked onchange="recalcBudget()" class="mr-2 accent-emerald-700" />FHR 館內折抵（-USD $600 折算日圓）</span>
+            <span id="lbl-fhr-jpy" class="font-mono font-bold text-emerald-700">-¥90,000</span>
+          </label>
+          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-blue-50 border border-blue-200 cursor-pointer">
+            <span><input id="chk-charter" type="checkbox" checked onchange="recalcBudget()" class="mr-2 accent-[#1e3a8a]" />青鳥日本包車（3 日台幣固定）</span>
+            <span class="font-mono font-bold text-[#1e3a8a]">NT$79,500</span>
+          </label>
         </div>
 
         <div class="grid sm:grid-cols-2 gap-3 text-xs sm:text-sm">
-          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
-            <span>含入 2/8 月波 醍醐コース（9位）</span>
-            <input id="chk-tsukinami" type="checkbox" checked onchange="recalcBudget()" class="w-4 h-4 accent-[#0B192C]" />
-          </label>
-          <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200">
-            <span>月波計稅方式</span>
-            <select id="sel-tsukinami-tax" onchange="recalcBudget()" class="px-2 py-1 rounded border border-slate-300 bg-white font-semibold text-xs">
-              <option value="326700">含稅服費 1.21（¥326,700）</option>
-              <option value="270000">未稅（¥270,000）</option>
-            </select>
+          <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200">
+            <div class="text-slate-500">日圓小計（約台幣換算）</div>
+            <div id="sum-jpy-display" class="font-mono font-bold text-slate-900 mt-1 text-base">¥1,985,132</div>
+            <div id="sum-jpy-twd" class="text-xs text-slate-500 mt-0.5">約 NT$ 426,803</div>
           </div>
-          <label class="flex items-center justify-between gap-2 p-3 rounded-xl bg-emerald-50 border border-emerald-200 cursor-pointer">
-            <span>套用 FHR 餐飲/SPA 折抵（USD $600）</span>
-            <input id="chk-fhr" type="checkbox" checked onchange="recalcBudget()" class="w-4 h-4 accent-emerald-700" />
-          </label>
-          <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="shrink-0">STAYNAVI 券折抵 (JPY)</span>
-            <input id="staynavi-jpy" type="number" step="1000" value="0" oninput="recalcBudget()" class="w-28 px-2 py-1 rounded border border-slate-300 font-mono text-right bg-white" />
-          </div>
-        </div>
-
-        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
-          <div class="rounded-xl bg-slate-50 p-3 border border-slate-200">
-            <div class="text-slate-500">住宿日圓小計</div>
-            <div id="sum-stay-jpy" class="font-mono font-bold text-slate-900 mt-0.5">¥1,748,432</div>
-          </div>
-          <div class="rounded-xl bg-slate-50 p-3 border border-slate-200">
-            <div class="text-slate-500">餐飲與自訂日圓</div>
-            <div id="sum-extra-jpy" class="font-mono font-bold text-slate-900 mt-0.5">¥326,700</div>
-          </div>
-          <div class="rounded-xl bg-slate-50 p-3 border border-slate-200">
-            <div class="text-slate-500">日圓總計（轉台幣）</div>
-            <div id="sum-jpy-twd" class="font-mono font-bold text-slate-900 mt-0.5">NT$ 435,778</div>
-          </div>
-          <div class="rounded-xl bg-slate-50 p-3 border border-slate-200">
-            <div class="text-slate-500">台幣包車</div>
-            <div class="font-mono font-bold text-slate-900 mt-0.5">NT$ 79,500</div>
-          </div>
-          <div class="rounded-xl bg-emerald-50 p-3 border border-emerald-200">
-            <div class="text-emerald-800">折抵總額</div>
-            <div id="sum-discount-twd" class="font-mono font-bold text-emerald-700 mt-0.5">-NT$ 19,200</div>
+          <div class="rounded-xl bg-slate-50 p-3.5 border border-slate-200">
+            <div class="text-slate-500">台幣固定項目</div>
+            <div id="sum-twd-fixed" class="font-mono font-bold text-slate-900 mt-1 text-base">NT$ 79,500</div>
           </div>
         </div>
 
         <div class="hero-gradient text-white rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div class="text-xs font-semibold text-[#E5C158]">預估總花費（TWD）</div>
-            <div class="text-[11px] text-slate-300 mt-0.5">個人機票收據參考（未併入團體試算）：實付 TWD 4,899 ／ 票面價 TWD 69,300</div>
-          </div>
-          <div id="budget-grand-twd" class="text-2xl font-bold font-mono text-[#E5C158]">NT$ 496,078</div>
+          <div class="text-xs sm:text-sm font-semibold text-[#F3D97E]">整體台幣總概算（不含機票）</div>
+          <div id="budget-grand-twd" class="text-2xl font-bold font-mono text-[#F3D97E]">NT$ 506,303</div>
         </div>
       </div>
 
-      <!-- 3. 出發前 12 項 VIP 檢核清單 -->
+      <!-- 第 5 區：出發前 12 項 VIP 檢核清單 -->
       <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <h2 class="font-serif-tc text-lg font-bold text-slate-900">✅ 出發前 VIP 檢核清單</h2>
+          <h2 class="font-serif-tc text-lg font-bold text-slate-900">✅ 出發前 12 項 VIP 檢核清單</h2>
           <div class="flex items-center gap-2">
             <span id="chk-count" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">0 / 12</span>
-            <button onclick="resetChecklist()" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700">重設</button>
+            <button onclick="resetChecklist()" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700">重置</button>
           </div>
         </div>
         <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
@@ -910,37 +950,31 @@
       </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="text-center text-xs text-slate-500 pt-4 pb-6 space-y-2">
-      <div class="no-print">
-        <button onclick="window.print()" class="px-4 py-1.5 rounded-full bg-white border border-slate-300 hover:border-[#D4AF37] text-slate-700 font-semibold shadow-sm transition">
-          🖨 列印完整旅遊手冊
-        </button>
-      </div>
-      <p>© 2027 關西海之京都・城崎・大阪奢華五日行｜專屬家族電子手冊</p>
+    <footer class="text-center text-xs text-slate-500 pt-4 pb-6">
+      © 2027 關西海之京都・城崎・大阪五日行｜家族旅遊互動手冊
     </footer>
   </main>
 
   <textarea id="clip-helper" class="fixed -top-96 left-0 opacity-0 pointer-events-none" aria-hidden="true"></textarea>
-  <div id="toast" class="toast-box">✓ <span id="toast-text">已複製！</span></div>
+  <div id="toast" class="toast-box">✓ <span id="toast-text">已複製</span></div>
 
   <script>
     const CHECKLIST_ITEMS = [
-      '1. 青鳥包車尾款 NT$ 39,750 匯款（2027/01/06 前）',
-      '2. 通知青鳥客服更新 2/8 終點為「大阪華爾道夫酒店 大深町5-54」並協調 09:00–19:00（2027/01/23 前）',
-      '3. 2/8 月波（9位）：確認 13 人中哪 9 位用餐與其餘 4 位晚餐安排，並補齊過敏／忌口回報',
-      '4. 2/8 晚餐接送動線確認（司機先送月波或飯店分乘計程車）',
-      '5. 2/9 大阪特色晚餐（13位）：聯繫 AMEX Centurion 秘書預訂 Tsukimi 月見或北新地包廂，並確認 FHR 跨房折抵規則',
-      '6. 華爾道夫酒店取消截止提醒（2027/02/06 00:00 JST 前最終確認）',
-      '7. 2/10 送機車輛預約（13 人＋15 件大行李往關西機場，建議 09:30 出發）',
-      '8. 間人温泉 炭平：回報晚到（約 18:35–19:10）、確認 19:45 夕食與 3 日前最終過敏名單',
-      '9. 西村屋本館：如有使用豐岡市故鄉納稅 STAYNAVI 券請提前完成、回報過敏忌口',
-      '10. 備妥日本現金：西村屋湯島財産區入浴料 ¥1,400、包車潛在超時費（¥10,000/hr）、小店與計程車零錢',
-      '11. 實體 AMEX Centurion 卡（華爾道夫入住必備）及全員護照（效期 6 個月以上）',
-      '12. 確認 eSIM/漫遊網路暢通（司機群組聯繫）、填寫 Visit Japan Web、確認冬季遊覽船與纜車當日營運'
+      '1. 確認全團 13 人護照效期（出發日起須滿 6 個月以上）',
+      '2. 2027/01/06 前付清青鳥包車尾款 NT$39,750（台新 812 2076-010-000-1848）',
+      '3. 2027/01/23 前通知青鳥客服將 2/8 抵達飯店改為 Waldorf Astoria Osaka（大深町5-54）並確認 D3 出發時間',
+      '4. 另行安排 2/10 返程（13 人＋15 件大行李）送機車輛或交通',
+      '5. 提前告知炭平 2/6 預計晚間入住時間並確認 19:45 晚餐；有過敏須 3 日前通知',
+      '6. 辦理西村屋本館 STAYNAVI 豐岡市ふるさと納税 30% 電子返禮券（保持現地決済）',
+      '7. 提前預約確認 2/7 香住漁港 かどや、2/8 出石皿蕎麥麵 玄（13 人團體與公休日）',
+      '8. 處理 2/8 晚餐月波（5CSR2AHC4M）過敏問卷及確認另 4 位用餐安排',
+      '9. 透過 AMEX 黑卡秘書協助預訂 2/9 大阪特色晚餐 13 人包廂或備案',
+      '10. 攜帶 AMEX Centurion 黑卡實體卡辦理華爾道夫入住（FHR 早餐與 USD $600 額度）',
+      '11. 準備日本上網 eSIM／漫遊（司機群組聯絡用）與冬季保暖防滑裝備',
+      '12. 出發前複查 2/6 天橋立/伊根遊覽船末班時間與 2/8 城崎纜車/和久傳之森冬季營運狀況'
     ];
 
-    const STORE_CHK = 'kansai2027_chk_final';
+    const STORE_CHK = 'kansai2027_share_chk_v2';
 
     window.addEventListener('DOMContentLoaded', () => {
       updateCountdown();
@@ -951,16 +985,15 @@
 
     function updateCountdown() {
       const target = new Date('2027-02-06T08:20:00+08:00').getTime();
-      const now = Date.now();
-      const diff = target - now;
+      const diff = target - Date.now();
       const el = document.getElementById('countdown-display');
       if (diff <= 0) {
         el.textContent = '旅程出發中！';
         return;
       }
-      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
-      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff / 3600000) % 24);
+      const m = Math.floor((diff / 60000) % 60);
       const s = Math.floor((diff / 1000) % 60);
       el.textContent = `${d}天 ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
     }
@@ -970,19 +1003,18 @@
       const panel = document.getElementById('panel-' + id);
       if (panel) panel.classList.add('active');
       document.querySelectorAll('.nav-pill').forEach(btn => {
-        const active = btn.dataset.tab === id;
-        if (active) {
-          btn.className = 'nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-[#D4AF37] text-[#0B192C] shadow';
+        if (btn.dataset.tab === id) {
+          btn.className = 'nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-[#D4AF37] text-[#0f172a] shadow';
           btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
         } else {
-          btn.className = 'nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/10 text-slate-100 hover:bg-white/20';
+          btn.className = 'nav-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white/15 text-white hover:bg-white/25';
         }
       });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function copyText(text, label) {
-      const done = () => showToast('已複製！' + (label ? ' ' + label : ''));
+      const done = () => showToast('已複製' + (label ? '：' + label : ''));
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
       } else {
@@ -1013,28 +1045,29 @@
     }
 
     function recalcBudget() {
-      const rateJpy = parseFloat(document.getElementById('rate-jpy').value) || 0.21;
-      const rateUsd = parseFloat(document.getElementById('rate-usd').value) || 32.0;
-      const extraDining = Math.max(0, parseFloat(document.getElementById('extra-dining-jpy').value) || 0);
-      const extraTransfer = Math.max(0, parseFloat(document.getElementById('extra-transfer-jpy').value) || 0);
-      const includeTsukinami = document.getElementById('chk-tsukinami').checked;
-      const tsukinamiJpy = includeTsukinami ? (parseFloat(document.getElementById('sel-tsukinami-tax').value) || 326700) : 0;
-      const useFhr = document.getElementById('chk-fhr').checked;
-      const staynaviJpy = Math.max(0, parseFloat(document.getElementById('staynavi-jpy').value) || 0);
+      const rateJpy = parseFloat(document.getElementById('rate-jpy').value) || 0.215;
+      const rateUsdJpy = parseFloat(document.getElementById('rate-usd-jpy').value) || 150;
+      const extraJpy = Math.max(0, parseFloat(document.getElementById('extra-jpy').value) || 0);
 
-      const stayJpy = 579250 + 531250 + 637932; // 1,748,432
-      const extraJpy = tsukinamiJpy + extraDining + extraTransfer;
-      const jpyTwd = Math.round((stayJpy + extraJpy) * rateJpy);
-      const charterTwd = 79500;
-      const fhrTwd = useFhr ? Math.round(600 * rateUsd) : 0;
-      const staynaviTwd = Math.round(staynaviJpy * rateJpy);
-      const discountTwd = fhrTwd + staynaviTwd;
-      const grandTwd = Math.max(0, jpyTwd + charterTwd - discountTwd);
+      const fhrJpy = Math.round(600 * rateUsdJpy);
+      document.getElementById('lbl-fhr-jpy').textContent = '-¥' + fhrJpy.toLocaleString();
 
-      document.getElementById('sum-stay-jpy').textContent = '¥' + stayJpy.toLocaleString();
-      document.getElementById('sum-extra-jpy').textContent = '¥' + extraJpy.toLocaleString();
-      document.getElementById('sum-jpy-twd').textContent = 'NT$ ' + jpyTwd.toLocaleString();
-      document.getElementById('sum-discount-twd').textContent = '-NT$ ' + discountTwd.toLocaleString();
+      let jpyTotal = extraJpy;
+      if (document.getElementById('chk-sumihei').checked) jpyTotal += 579250;
+      if (document.getElementById('chk-nishimuraya').checked) jpyTotal += 529850;
+      if (document.getElementById('chk-bathfee').checked) jpyTotal += 1400;
+      if (document.getElementById('chk-staynavi').checked) jpyTotal -= 158730;
+      if (document.getElementById('chk-waldorf').checked) jpyTotal += 637932;
+      if (document.getElementById('chk-tsukinami').checked) jpyTotal += 326700;
+      if (document.getElementById('chk-fhr').checked) jpyTotal -= fhrJpy;
+
+      const twdFixed = document.getElementById('chk-charter').checked ? 79500 : 0;
+      const jpyToTwd = Math.round(jpyTotal * rateJpy);
+      const grandTwd = Math.max(0, jpyToTwd + twdFixed);
+
+      document.getElementById('sum-jpy-display').textContent = '¥' + jpyTotal.toLocaleString();
+      document.getElementById('sum-jpy-twd').textContent = '約 NT$ ' + jpyToTwd.toLocaleString();
+      document.getElementById('sum-twd-fixed').textContent = 'NT$ ' + twdFixed.toLocaleString();
       document.getElementById('budget-grand-twd').textContent = 'NT$ ' + grandTwd.toLocaleString();
     }
 
@@ -1052,7 +1085,7 @@
     function resetChecklist() {
       try { localStorage.setItem(STORE_CHK, JSON.stringify({})); } catch (e) {}
       renderChecklist();
-      showToast('已重設檢核清單');
+      showToast('已重置檢核清單');
     }
 
     function renderChecklist() {
